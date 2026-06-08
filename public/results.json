@@ -1,0 +1,1172 @@
+[
+  {
+    "puesto": 1,
+    "placa": "217",
+    "nombre": "CARLOS ALBERTO GUTIERREZ",
+    "categoria": "SENIOR (18-29)",
+    "ciudad": "Curiti",
+    "tiempo": "1:44:45",
+    "diferencia": "--",
+    "diploma": "diplomas/217.pdf"
+  },
+  {
+    "puesto": 2,
+    "placa": "206",
+    "nombre": "CRISTIAN CAMILO CUBIDES",
+    "categoria": "SENIOR (18-29)",
+    "ciudad": "Miraflores",
+    "tiempo": "1:44:55",
+    "diferencia": "+10",
+    "diploma": "diplomas/206.pdf"
+  },
+  {
+    "puesto": 3,
+    "placa": "230",
+    "nombre": "JOHN ALEXANDER PICO",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "",
+    "tiempo": "1:52:37",
+    "diferencia": "+7:52",
+    "diploma": "diplomas/230.pdf"
+  },
+  {
+    "puesto": 4,
+    "placa": "211",
+    "nombre": "Emmanuel Avelino Caceres",
+    "categoria": "SENIOR (18-29)",
+    "ciudad": "San Gil",
+    "tiempo": "1:52:55",
+    "diferencia": "+8:10",
+    "diploma": "diplomas/211.pdf"
+  },
+  {
+    "puesto": 5,
+    "placa": "207",
+    "nombre": "DAVID ANDRÉS FIGUEROA",
+    "categoria": "SENIOR (18-29)",
+    "ciudad": "",
+    "tiempo": "1:54:21",
+    "diferencia": "+9:36",
+    "diploma": "diplomas/207.pdf"
+  },
+  {
+    "puesto": 6,
+    "placa": "240",
+    "nombre": "JORGE LUIS CANTILLO SOLANO",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "",
+    "tiempo": "1:54:25",
+    "diferencia": "+9:40",
+    "diploma": "diplomas/240.pdf"
+  },
+  {
+    "puesto": 7,
+    "placa": "228",
+    "nombre": "JOHN JAIRO CARVAJAL",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "Bucaramanga",
+    "tiempo": "1:55:51",
+    "diferencia": "+11:06",
+    "diploma": "diplomas/228.pdf"
+  },
+  {
+    "puesto": 8,
+    "placa": "260",
+    "nombre": "LUCHO CARVAJAL",
+    "categoria": "MASTER B (40-49)",
+    "ciudad": "",
+    "tiempo": "1:57:39",
+    "diferencia": "+12:54",
+    "diploma": "diplomas/260.pdf"
+  },
+  {
+    "puesto": 9,
+    "placa": "215",
+    "nombre": "JONATAN SAMUEL CORONADO CASTAÑEDA",
+    "categoria": "SENIOR (18-29)",
+    "ciudad": "Bucaramanga",
+    "tiempo": "2:00:52",
+    "diferencia": "+16:07",
+    "diploma": "diplomas/215.pdf"
+  },
+  {
+    "puesto": 10,
+    "placa": "247",
+    "nombre": "WINNER ANACONA",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "",
+    "tiempo": "2:00:53",
+    "diferencia": "+16:08",
+    "diploma": "diplomas/247.pdf"
+  },
+  {
+    "puesto": 11,
+    "placa": "271",
+    "nombre": "YONI DAVID LEAL",
+    "categoria": "MASTER B (40-49)",
+    "ciudad": "Pamplona",
+    "tiempo": "2:01:07",
+    "diferencia": "+16:22",
+    "diploma": "diplomas/271.pdf"
+  },
+  {
+    "puesto": 12,
+    "placa": "246",
+    "nombre": "JHONATAN EMILIO VARGAS ESTRADA",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "",
+    "tiempo": "2:03:52",
+    "diferencia": "+19:07",
+    "diploma": "diplomas/246.pdf"
+  },
+  {
+    "puesto": 13,
+    "placa": "205",
+    "nombre": "ADRIÁN VARGAS",
+    "categoria": "SENIOR (18-29)",
+    "ciudad": "Tunja",
+    "tiempo": "2:03:58",
+    "diferencia": "+19:13",
+    "diploma": "diplomas/205.pdf"
+  },
+  {
+    "puesto": 14,
+    "placa": "234",
+    "nombre": "JHON FREDY MOLINA BELTRAN",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "Tunja",
+    "tiempo": "2:06:30",
+    "diferencia": "+21:45",
+    "diploma": "diplomas/234.pdf"
+  },
+  {
+    "puesto": 15,
+    "placa": "233",
+    "nombre": "LUIS HUMBERTO CUADROS",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "Tunja",
+    "tiempo": "2:06:41",
+    "diferencia": "+21:56",
+    "diploma": "diplomas/233.pdf"
+  },
+  {
+    "puesto": 16,
+    "placa": "285",
+    "nombre": "JAIME MORA DÍAZ",
+    "categoria": "MASTER C (+50)",
+    "ciudad": "Bucaramanga",
+    "tiempo": "2:07:19",
+    "diferencia": "+22:34",
+    "diploma": "diplomas/285.pdf"
+  },
+  {
+    "puesto": 17,
+    "placa": "273",
+    "nombre": "WILSON ZAMBRANO LARROTA",
+    "categoria": "MASTER B (40-49)",
+    "ciudad": "",
+    "tiempo": "2:07:22",
+    "diferencia": "+22:37",
+    "diploma": "diplomas/273.pdf"
+  },
+  {
+    "puesto": 18,
+    "placa": "218",
+    "nombre": "YEFERSON FERNEY MANTILLA",
+    "categoria": "SENIOR (18-29)",
+    "ciudad": "",
+    "tiempo": "2:09:42",
+    "diferencia": "+24:57",
+    "diploma": "diplomas/218.pdf"
+  },
+  {
+    "puesto": 19,
+    "placa": "298",
+    "nombre": "JORGE ALIRIO ORTIZ ZAMBRANO",
+    "categoria": "RECREATIVOS",
+    "ciudad": "Pinchote",
+    "tiempo": "2:09:56",
+    "diferencia": "+25:11",
+    "diploma": "diplomas/298.pdf"
+  },
+  {
+    "puesto": 20,
+    "placa": "223",
+    "nombre": "FERNANDO BAYONA",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "San Gil",
+    "tiempo": "2:11:53",
+    "diferencia": "+27:08",
+    "diploma": "diplomas/223.pdf"
+  },
+  {
+    "puesto": 21,
+    "placa": "225",
+    "nombre": "ANDRES GALVIS",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "San Gil",
+    "tiempo": "2:13:46",
+    "diferencia": "+29:01",
+    "diploma": "diplomas/225.pdf"
+  },
+  {
+    "puesto": 22,
+    "placa": "210",
+    "nombre": "JUAN DARIO BARCENAS",
+    "categoria": "SENIOR (18-29)",
+    "ciudad": "",
+    "tiempo": "2:13:57",
+    "diferencia": "+29:12",
+    "diploma": "diplomas/210.pdf"
+  },
+  {
+    "puesto": 23,
+    "placa": "261",
+    "nombre": "JULIÁN SANTANA AGUILAR",
+    "categoria": "MASTER B (40-49)",
+    "ciudad": "Bucaramanga",
+    "tiempo": "2:14:15",
+    "diferencia": "+29:30",
+    "diploma": "diplomas/261.pdf"
+  },
+  {
+    "puesto": 24,
+    "placa": "280",
+    "nombre": "MIGUEL ANGEL PINZON PRADA",
+    "categoria": "MASTER C (+50)",
+    "ciudad": "Contratación",
+    "tiempo": "2:14:22",
+    "diferencia": "+29:37",
+    "diploma": "diplomas/280.pdf"
+  },
+  {
+    "puesto": 25,
+    "placa": "209",
+    "nombre": "CARLOS ANDRÉS HERRERA",
+    "categoria": "SENIOR (18-29)",
+    "ciudad": "",
+    "tiempo": "2:17:39",
+    "diferencia": "+32:54",
+    "diploma": "diplomas/209.pdf"
+  },
+  {
+    "puesto": 26,
+    "placa": "267",
+    "nombre": "CRISTIAN SOTO",
+    "categoria": "MASTER B (40-49)",
+    "ciudad": "San Gil",
+    "tiempo": "2:17:53",
+    "diferencia": "+33:08",
+    "diploma": "diplomas/267.pdf"
+  },
+  {
+    "puesto": 27,
+    "placa": "214",
+    "nombre": "JOSE MANUEL YUNQUIL SANDOVAL",
+    "categoria": "SENIOR (18-29)",
+    "ciudad": "Pinchote",
+    "tiempo": "2:18:07",
+    "diferencia": "+33:22",
+    "diploma": "diplomas/214.pdf"
+  },
+  {
+    "puesto": 28,
+    "placa": "253",
+    "nombre": "HÉCTOR RICARDO VARGAS JEREZ",
+    "categoria": "MASTER B (40-49)",
+    "ciudad": "Barbosa",
+    "tiempo": "2:18:10",
+    "diferencia": "+33:25",
+    "diploma": "diplomas/253.pdf"
+  },
+  {
+    "puesto": 29,
+    "placa": "229",
+    "nombre": "JEFERSON LEONARDO VILLAMIZAR JAIMES",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "",
+    "tiempo": "2:18:36",
+    "diferencia": "+33:51",
+    "diploma": "diplomas/229.pdf"
+  },
+  {
+    "puesto": 30,
+    "placa": "201",
+    "nombre": "OSCAR ANDRÉS CASTAÑEDA MARÍN",
+    "categoria": "SENIOR (18-29)",
+    "ciudad": "Barbosa",
+    "tiempo": "2:18:46",
+    "diferencia": "+34:01",
+    "diploma": "diplomas/201.pdf"
+  },
+  {
+    "puesto": 31,
+    "placa": "307",
+    "nombre": "LUIS MIGUEL ORTIZ CARREÑO",
+    "categoria": "RECREATIVOS",
+    "ciudad": "Pinchote",
+    "tiempo": "2:19:05",
+    "diferencia": "+34:20",
+    "diploma": "diplomas/307.pdf"
+  },
+  {
+    "puesto": 32,
+    "placa": "263",
+    "nombre": "JAVIER ALEXANDER BENÍTES REYES",
+    "categoria": "MASTER B (40-49)",
+    "ciudad": "",
+    "tiempo": "2:19:30",
+    "diferencia": "+34:45",
+    "diploma": "diplomas/263.pdf"
+  },
+  {
+    "puesto": 33,
+    "placa": "257",
+    "nombre": "CÉSAR AUGUSTO TRIANA BAYONA",
+    "categoria": "MASTER B (40-49)",
+    "ciudad": "",
+    "tiempo": "2:19:39",
+    "diferencia": "+34:54",
+    "diploma": "diplomas/257.pdf"
+  },
+  {
+    "puesto": 34,
+    "placa": "244",
+    "nombre": "ERWIN MENESES",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "",
+    "tiempo": "2:20:10",
+    "diferencia": "+35:25",
+    "diploma": "diplomas/244.pdf"
+  },
+  {
+    "puesto": 35,
+    "placa": "212",
+    "nombre": "ANDRÉS PORRAS",
+    "categoria": "SENIOR (18-29)",
+    "ciudad": "Contratación",
+    "tiempo": "2:20:36",
+    "diferencia": "+35:51",
+    "diploma": "diplomas/212.pdf"
+  },
+  {
+    "puesto": 36,
+    "placa": "227",
+    "nombre": "CARLOS CASTILLO",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "San Gil",
+    "tiempo": "2:20:43",
+    "diferencia": "+35:58",
+    "diploma": "diplomas/227.pdf"
+  },
+  {
+    "puesto": 37,
+    "placa": "265",
+    "nombre": "NEFTALÍ ROJAS GARCÍA",
+    "categoria": "MASTER B (40-49)",
+    "ciudad": "Contratación",
+    "tiempo": "2:20:54",
+    "diferencia": "+36:09",
+    "diploma": "diplomas/265.pdf"
+  },
+  {
+    "puesto": 38,
+    "placa": "400",
+    "nombre": "JOHANNI QUINTERO PINZON",
+    "categoria": "SENIOR (18-29)",
+    "ciudad": "Aratoca",
+    "tiempo": "2:20:56",
+    "diferencia": "+36:11",
+    "diploma": "diplomas/400.pdf"
+  },
+  {
+    "puesto": 39,
+    "placa": "274",
+    "nombre": "EBEL JULIO RIVERA",
+    "categoria": "MASTER B (40-49)",
+    "ciudad": "",
+    "tiempo": "2:22:35",
+    "diferencia": "+37:50",
+    "diploma": "diplomas/274.pdf"
+  },
+  {
+    "puesto": 40,
+    "placa": "258",
+    "nombre": "ALEX SANDRO DUARTE",
+    "categoria": "MASTER B (40-49)",
+    "ciudad": "San Gil",
+    "tiempo": "2:25:11",
+    "diferencia": "+40:26",
+    "diploma": "diplomas/258.pdf"
+  },
+  {
+    "puesto": 41,
+    "placa": "323",
+    "nombre": "Hernan Dario Leon Ochoa",
+    "categoria": "SENIOR (18-29)",
+    "ciudad": "Contratación",
+    "tiempo": "2:25:17",
+    "diferencia": "+40:32",
+    "diploma": "diplomas/323.pdf"
+  },
+  {
+    "puesto": 42,
+    "placa": "275",
+    "nombre": "CÉSAR URIEL BALLESTEROS MARIN",
+    "categoria": "MASTER B (40-49)",
+    "ciudad": "Vélez",
+    "tiempo": "2:26:20",
+    "diferencia": "+41:35",
+    "diploma": "diplomas/275.pdf"
+  },
+  {
+    "puesto": 43,
+    "placa": "289",
+    "nombre": "SILVIA ARRIETA",
+    "categoria": "DAMAS UNICA",
+    "ciudad": "",
+    "tiempo": "2:26:40",
+    "diferencia": "+41:55",
+    "diploma": "diplomas/289.pdf"
+  },
+  {
+    "puesto": 44,
+    "placa": "245",
+    "nombre": "CARLOS AUGUSTO VASQUEZ",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "",
+    "tiempo": "2:27:18",
+    "diferencia": "+42:33",
+    "diploma": "diplomas/245.pdf"
+  },
+  {
+    "puesto": 45,
+    "placa": "276",
+    "nombre": "WILLIAM ENRIQUE VARGAS PALACIOS",
+    "categoria": "MASTER C (+50)",
+    "ciudad": "Tunja",
+    "tiempo": "2:27:37",
+    "diferencia": "+42:52",
+    "diploma": "diplomas/276.pdf"
+  },
+  {
+    "puesto": 46,
+    "placa": "318",
+    "nombre": "RENE DIAZ",
+    "categoria": "BULL (90 KGS)",
+    "ciudad": "",
+    "tiempo": "2:28:00",
+    "diferencia": "+43:15",
+    "diploma": "diplomas/318.pdf"
+  },
+  {
+    "puesto": 47,
+    "placa": "256",
+    "nombre": "ERNESTO BERNAL VARGAS",
+    "categoria": "MASTER B (40-49)",
+    "ciudad": "",
+    "tiempo": "2:28:04",
+    "diferencia": "+43:19",
+    "diploma": "diplomas/256.pdf"
+  },
+  {
+    "puesto": 48,
+    "placa": "315",
+    "nombre": "GERMÁN DAVID SÁNCHEZ RUIZ",
+    "categoria": "BULL (90 KGS)",
+    "ciudad": "",
+    "tiempo": "2:28:09",
+    "diferencia": "+43:24",
+    "diploma": "diplomas/315.pdf"
+  },
+  {
+    "puesto": 49,
+    "placa": "310",
+    "nombre": "SANTIAGO ZAMORA",
+    "categoria": "RECREATIVOS",
+    "ciudad": "Barbosa",
+    "tiempo": "2:28:44",
+    "diferencia": "+43:59",
+    "diploma": "diplomas/310.pdf"
+  },
+  {
+    "puesto": 50,
+    "placa": "317",
+    "nombre": "YOINER YAMITH AMAYA RODRÍGUEZ",
+    "categoria": "BULL (90 KGS)",
+    "ciudad": "",
+    "tiempo": "2:28:57",
+    "diferencia": "+44:12",
+    "diploma": "diplomas/317.pdf"
+  },
+  {
+    "puesto": 51,
+    "placa": "291",
+    "nombre": "VANESSA TARAZONA ROJAS",
+    "categoria": "DAMAS UNICA",
+    "ciudad": "Bucaramanga",
+    "tiempo": "2:29:42",
+    "diferencia": "+44:57",
+    "diploma": "diplomas/291.pdf"
+  },
+  {
+    "puesto": 52,
+    "placa": "284",
+    "nombre": "JOSÉ WILLIAM PRADA APARICIO",
+    "categoria": "MASTER C (+50)",
+    "ciudad": "San Vicente de Chucuri",
+    "tiempo": "2:30:14",
+    "diferencia": "+45:29",
+    "diploma": "diplomas/284.pdf"
+  },
+  {
+    "puesto": 53,
+    "placa": "243",
+    "nombre": "JENINSON HERNANDEZ SARMIENTO",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "Barrancabermeja",
+    "tiempo": "2:31:16",
+    "diferencia": "+46:31",
+    "diploma": "diplomas/243.pdf"
+  },
+  {
+    "puesto": 54,
+    "placa": "222",
+    "nombre": "LUIS ALBERTO SUAREZ PADILLA",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "Contratación",
+    "tiempo": "2:31:24",
+    "diferencia": "+46:39",
+    "diploma": "diplomas/222.pdf"
+  },
+  {
+    "puesto": 55,
+    "placa": "287",
+    "nombre": "LUNA ALEJANDRA REMOLINA LIZCANO",
+    "categoria": "DAMAS UNICA",
+    "ciudad": "Tunja",
+    "tiempo": "2:31:26",
+    "diferencia": "+46:41",
+    "diploma": "diplomas/287.pdf"
+  },
+  {
+    "puesto": 56,
+    "placa": "316",
+    "nombre": "Leonel Fernando Pacheco Avila",
+    "categoria": "BULL (90 KGS)",
+    "ciudad": "Tunja",
+    "tiempo": "2:31:28",
+    "diferencia": "+46:43",
+    "diploma": "diplomas/316.pdf"
+  },
+  {
+    "puesto": 57,
+    "placa": "216",
+    "nombre": "LEONARDO GARCIA",
+    "categoria": "SENIOR (18-29)",
+    "ciudad": "San Gil",
+    "tiempo": "2:31:41",
+    "diferencia": "+46:56",
+    "diploma": "diplomas/216.pdf"
+  },
+  {
+    "puesto": 58,
+    "placa": "224",
+    "nombre": "ADRIAN OSVALDO GUERRERO SARMIENTO",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "Contratación",
+    "tiempo": "2:31:49",
+    "diferencia": "+47:04",
+    "diploma": "diplomas/224.pdf"
+  },
+  {
+    "puesto": 59,
+    "placa": "226",
+    "nombre": "HELBER CASTRO PINZÓN",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "San Gil",
+    "tiempo": "2:33:06",
+    "diferencia": "+48:21",
+    "diploma": "diplomas/226.pdf"
+  },
+  {
+    "puesto": 60,
+    "placa": "220",
+    "nombre": "JOAN FERNANDO CHACÓN COSSIO",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "",
+    "tiempo": "2:33:14",
+    "diferencia": "+48:29",
+    "diploma": "diplomas/220.pdf"
+  },
+  {
+    "puesto": 61,
+    "placa": "262",
+    "nombre": "HENRY MARTINEZ RODRIGUEZ",
+    "categoria": "MASTER B (40-49)",
+    "ciudad": "Bucaramanga",
+    "tiempo": "2:33:29",
+    "diferencia": "+48:44",
+    "diploma": "diplomas/262.pdf"
+  },
+  {
+    "puesto": 62,
+    "placa": "268",
+    "nombre": "JAVIER CORREA",
+    "categoria": "MASTER B (40-49)",
+    "ciudad": "",
+    "tiempo": "2:34:31",
+    "diferencia": "+49:46",
+    "diploma": "diplomas/268.pdf"
+  },
+  {
+    "puesto": 63,
+    "placa": "279",
+    "nombre": "RAÚL PORRAS",
+    "categoria": "MASTER C (+50)",
+    "ciudad": "San Gil",
+    "tiempo": "2:35:50",
+    "diferencia": "+51:05",
+    "diploma": "diplomas/279.pdf"
+  },
+  {
+    "puesto": 64,
+    "placa": "236",
+    "nombre": "JUNNIOR BUITRAGO",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "San Gil",
+    "tiempo": "2:37:08",
+    "diferencia": "+52:23",
+    "diploma": "diplomas/236.pdf"
+  },
+  {
+    "puesto": 65,
+    "placa": "294",
+    "nombre": "YULI BAUTISTA",
+    "categoria": "DAMAS UNICA",
+    "ciudad": "San Gil",
+    "tiempo": "2:38:26",
+    "diferencia": "+53:41",
+    "diploma": "diplomas/294.pdf"
+  },
+  {
+    "puesto": 66,
+    "placa": "283",
+    "nombre": "DELFO GÓMEZ BARAJAS",
+    "categoria": "MASTER C (+50)",
+    "ciudad": "",
+    "tiempo": "2:38:31",
+    "diferencia": "+53:46",
+    "diploma": "diplomas/283.pdf"
+  },
+  {
+    "puesto": 67,
+    "placa": "242",
+    "nombre": "JUAN MARIO LEGUIZAMÓN BUITRAGO",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "Tunja",
+    "tiempo": "2:39:29",
+    "diferencia": "+54:44",
+    "diploma": "diplomas/242.pdf"
+  },
+  {
+    "puesto": 68,
+    "placa": "251",
+    "nombre": "JOHN RENDON",
+    "categoria": "MASTER B (40-49)",
+    "ciudad": "",
+    "tiempo": "2:39:59",
+    "diferencia": "+55:14",
+    "diploma": "diplomas/251.pdf"
+  },
+  {
+    "puesto": 69,
+    "placa": "281",
+    "nombre": "HUGO FERNANDO FUERTE SALAMANCA",
+    "categoria": "MASTER C (+50)",
+    "ciudad": "Tunja",
+    "tiempo": "2:40:01",
+    "diferencia": "+55:16",
+    "diploma": "diplomas/281.pdf"
+  },
+  {
+    "puesto": 70,
+    "placa": "272",
+    "nombre": "LEONARDO FABIO GARCÍA BECERRA",
+    "categoria": "MASTER B (40-49)",
+    "ciudad": "Curití",
+    "tiempo": "2:41:06",
+    "diferencia": "+56:21",
+    "diploma": "diplomas/272.pdf"
+  },
+  {
+    "puesto": 71,
+    "placa": "259",
+    "nombre": "HERNAN DARIO VILLANUEVA ACEVEDO",
+    "categoria": "MASTER B (40-49)",
+    "ciudad": "",
+    "tiempo": "2:41:28",
+    "diferencia": "+56:43",
+    "diploma": "diplomas/259.pdf"
+  },
+  {
+    "puesto": 72,
+    "placa": "248",
+    "nombre": "HERNANDO DULCEY",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "Bucaramanga",
+    "tiempo": "2:43:00",
+    "diferencia": "+58:15",
+    "diploma": "diplomas/248.pdf"
+  },
+  {
+    "puesto": 73,
+    "placa": "303",
+    "nombre": "LUIS EDUARDO DUARTE PERDOMO",
+    "categoria": "RECREATIVOS",
+    "ciudad": "Socorro",
+    "tiempo": "2:43:41",
+    "diferencia": "+58:56",
+    "diploma": "diplomas/303.pdf"
+  },
+  {
+    "puesto": 74,
+    "placa": "221",
+    "nombre": "EIMAR ALFONSO ESPITIA GÓMEZ",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "Socorro",
+    "tiempo": "2:43:43",
+    "diferencia": "+58:58",
+    "diploma": "diplomas/221.pdf"
+  },
+  {
+    "puesto": 75,
+    "placa": "237",
+    "nombre": "JULIAN TARAZONA",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "San Gil",
+    "tiempo": "2:44:01",
+    "diferencia": "+59:16",
+    "diploma": "diplomas/237.pdf"
+  },
+  {
+    "puesto": 76,
+    "placa": "309",
+    "nombre": "JOSÉ ALBERTO CALVO JIMÉNEZ",
+    "categoria": "RECREATIVOS",
+    "ciudad": "",
+    "tiempo": "2:47:39",
+    "diferencia": "+1:02:54",
+    "diploma": "diplomas/309.pdf"
+  },
+  {
+    "puesto": 77,
+    "placa": "320",
+    "nombre": "HORACIO ALBARRACIN",
+    "categoria": "MASTER B (40-49)",
+    "ciudad": "San Gil",
+    "tiempo": "2:48:40",
+    "diferencia": "+1:03:55",
+    "diploma": "diplomas/320.pdf"
+  },
+  {
+    "puesto": 78,
+    "placa": "252",
+    "nombre": "ALFONSO MALAGON AVILA",
+    "categoria": "MASTER B (40-49)",
+    "ciudad": "San Gil",
+    "tiempo": "2:48:53",
+    "diferencia": "+1:04:08",
+    "diploma": "diplomas/252.pdf"
+  },
+  {
+    "puesto": 79,
+    "placa": "254",
+    "nombre": "CESAR ORLANDO SALAMANCA RODRIGUEZ",
+    "categoria": "MASTER B (40-49)",
+    "ciudad": "",
+    "tiempo": "2:51:52",
+    "diferencia": "+1:07:07",
+    "diploma": "diplomas/254.pdf"
+  },
+  {
+    "puesto": 80,
+    "placa": "295",
+    "nombre": "MARÍA JULIANA LÓPEZ GÓMEZ",
+    "categoria": "DAMAS UNICA",
+    "ciudad": "San Gil",
+    "tiempo": "2:52:50",
+    "diferencia": "+1:08:05",
+    "diploma": "diplomas/295.pdf"
+  },
+  {
+    "puesto": 81,
+    "placa": "266",
+    "nombre": "JORGE GUTIERREZ",
+    "categoria": "MASTER B (40-49)",
+    "ciudad": "",
+    "tiempo": "2:52:50",
+    "diferencia": "+1:08:05",
+    "diploma": "diplomas/266.pdf"
+  },
+  {
+    "puesto": 82,
+    "placa": "297",
+    "nombre": "MARÍA MARGARITA GIRALDO GARCÍA",
+    "categoria": "DAMAS UNICA",
+    "ciudad": "",
+    "tiempo": "2:52:50",
+    "diferencia": "+1:08:05",
+    "diploma": "diplomas/297.pdf"
+  },
+  {
+    "puesto": 83,
+    "placa": "288",
+    "nombre": "GINNA KATHERIN MANTILLA VARGAS",
+    "categoria": "DAMAS UNICA",
+    "ciudad": "",
+    "tiempo": "2:53:33",
+    "diferencia": "+1:08:48",
+    "diploma": "diplomas/288.pdf"
+  },
+  {
+    "puesto": 84,
+    "placa": "301",
+    "nombre": "ARVEY ARCINIEGAS",
+    "categoria": "RECREATIVOS",
+    "ciudad": "Barbosa",
+    "tiempo": "2:54:15",
+    "diferencia": "+1:09:30",
+    "diploma": "diplomas/301.pdf"
+  },
+  {
+    "puesto": 85,
+    "placa": "250",
+    "nombre": "FRANK EDUARD MONSALVE RINCON",
+    "categoria": "MASTER B (40-49)",
+    "ciudad": "",
+    "tiempo": "2:56:32",
+    "diferencia": "+1:11:47",
+    "diploma": "diplomas/250.pdf"
+  },
+  {
+    "puesto": 86,
+    "placa": "314",
+    "nombre": "OLMER FABIÁN MORENO ORTIZ",
+    "categoria": "BULL (90 KGS)",
+    "ciudad": "Aratoca",
+    "tiempo": "2:56:50",
+    "diferencia": "+1:12:05",
+    "diploma": "diplomas/314.pdf"
+  },
+  {
+    "puesto": 87,
+    "placa": "290",
+    "nombre": "NATHALY PARDO",
+    "categoria": "DAMAS UNICA",
+    "ciudad": "",
+    "tiempo": "2:57:06",
+    "diferencia": "+1:12:21",
+    "diploma": "diplomas/290.pdf"
+  },
+  {
+    "puesto": 88,
+    "placa": "219",
+    "nombre": "FREDDY ALEXANDER QUINTERO ORTIZ",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "San Gil",
+    "tiempo": "2:58:20",
+    "diferencia": "+1:13:35",
+    "diploma": "diplomas/219.pdf"
+  },
+  {
+    "puesto": 89,
+    "placa": "278",
+    "nombre": "LUIS MORENO CARREÑO",
+    "categoria": "MASTER C (+50)",
+    "ciudad": "Contratación",
+    "tiempo": "2:59:05",
+    "diferencia": "+1:14:20",
+    "diploma": "diplomas/278.pdf"
+  },
+  {
+    "puesto": 90,
+    "placa": "203",
+    "nombre": "ADNER DAVID CAMACHO MARÍN",
+    "categoria": "SENIOR (18-29)",
+    "ciudad": "San Gil",
+    "tiempo": "3:02:12",
+    "diferencia": "+1:17:27",
+    "diploma": "diplomas/203.pdf"
+  },
+  {
+    "puesto": 91,
+    "placa": "239",
+    "nombre": "CARLOS ANDRÉS PÉREZ ÁVILA",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "Bucaramanga",
+    "tiempo": "3:02:25",
+    "diferencia": "+1:17:40",
+    "diploma": "diplomas/239.pdf"
+  },
+  {
+    "puesto": 92,
+    "placa": "293",
+    "nombre": "CLAUDIA PATRICIA ANTOLINEZ ASCANIO",
+    "categoria": "DAMAS UNICA",
+    "ciudad": "Bucaramanga",
+    "tiempo": "3:02:47",
+    "diferencia": "+1:18:02",
+    "diploma": "diplomas/293.pdf"
+  },
+  {
+    "puesto": 93,
+    "placa": "264",
+    "nombre": "RIGO ALVAREZ",
+    "categoria": "MASTER B (40-49)",
+    "ciudad": "",
+    "tiempo": "3:04:42",
+    "diferencia": "+1:19:57",
+    "diploma": "diplomas/264.pdf"
+  },
+  {
+    "puesto": 94,
+    "placa": "312",
+    "nombre": "OSCAR REY",
+    "categoria": "BULL (90 KGS)",
+    "ciudad": "Floridablanca",
+    "tiempo": "3:06:30",
+    "diferencia": "+1:21:45",
+    "diploma": "diplomas/312.pdf"
+  },
+  {
+    "puesto": 95,
+    "placa": "296",
+    "nombre": "ASTRID YULIETH ORDUZ RAMÍREZ",
+    "categoria": "DAMAS UNICA",
+    "ciudad": "Bucaramanga",
+    "tiempo": "3:12:11",
+    "diferencia": "+1:27:26",
+    "diploma": "diplomas/296.pdf"
+  },
+  {
+    "puesto": 96,
+    "placa": "255",
+    "nombre": "NICOLÁS SILVA ORDÓÑEZ",
+    "categoria": "MASTER B (40-49)",
+    "ciudad": "Bucaramanga",
+    "tiempo": "3:13:04",
+    "diferencia": "+1:28:19",
+    "diploma": "diplomas/255.pdf"
+  },
+  {
+    "puesto": 97,
+    "placa": "311",
+    "nombre": "RAÚL CARREÑO",
+    "categoria": "BULL (90 KGS)",
+    "ciudad": "Barichara",
+    "tiempo": "3:17:09",
+    "diferencia": "+1:32:24",
+    "diploma": "diplomas/311.pdf"
+  },
+  {
+    "puesto": 98,
+    "placa": "299",
+    "nombre": "OLITH ANTONIO ARDILA JAIMES",
+    "categoria": "RECREATIVOS",
+    "ciudad": "San Gil",
+    "tiempo": "3:21:43",
+    "diferencia": "+1:36:58",
+    "diploma": "diplomas/299.pdf"
+  },
+  {
+    "puesto": 99,
+    "placa": "286",
+    "nombre": "SERGIO SALAZAR",
+    "categoria": "MASTER C (+50)",
+    "ciudad": "",
+    "tiempo": "3:24:13",
+    "diferencia": "+1:39:28",
+    "diploma": "diplomas/286.pdf"
+  },
+  {
+    "puesto": 100,
+    "placa": "305",
+    "nombre": "Edwin Gomez",
+    "categoria": "RECREATIVOS",
+    "ciudad": "Aratoca",
+    "tiempo": "3:25:00",
+    "diferencia": "+1:40:15",
+    "diploma": "diplomas/305.pdf"
+  },
+  {
+    "puesto": 101,
+    "placa": "232",
+    "nombre": "FABIO HERNÁNDEZ",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "",
+    "tiempo": "3:33:39",
+    "diferencia": "+1:48:54",
+    "diploma": "diplomas/232.pdf"
+  },
+  {
+    "puesto": 102,
+    "placa": "231",
+    "nombre": "IVÁN SÁNCHEZ",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "",
+    "tiempo": "3:33:45",
+    "diferencia": "+1:49:00",
+    "diploma": "diplomas/231.pdf"
+  },
+  {
+    "puesto": 103,
+    "placa": "304",
+    "nombre": "JUAN SEBASTIÁN BERNAL RAMÍREZ",
+    "categoria": "RECREATIVOS",
+    "ciudad": "Samacá",
+    "tiempo": "3:34:55",
+    "diferencia": "+1:50:10",
+    "diploma": "diplomas/304.pdf"
+  },
+  {
+    "puesto": 104,
+    "placa": "235",
+    "nombre": "CRISTIAN AYALA",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "Curití",
+    "tiempo": "3:55:33",
+    "diferencia": "+2:10:48",
+    "diploma": "diplomas/235.pdf"
+  },
+  {
+    "puesto": 105,
+    "placa": "282",
+    "nombre": "JAIRO MANUEL PEREZ PEREZ",
+    "categoria": "MASTER C (+50)",
+    "ciudad": "Cúcuta",
+    "tiempo": "3:58:23",
+    "diferencia": "+2:13:38",
+    "diploma": "diplomas/282.pdf"
+  },
+  {
+    "puesto": 106,
+    "placa": "213",
+    "nombre": "JUAN DIEGO GÓMEZ",
+    "categoria": "SENIOR (18-29)",
+    "ciudad": "Villa Nueva",
+    "tiempo": "4:00:43",
+    "diferencia": "+2:15:58",
+    "diploma": "diplomas/213.pdf"
+  },
+  {
+    "puesto": 107,
+    "placa": "270",
+    "nombre": "RICARDO IVAN TIBADUIZA DIAZ",
+    "categoria": "MASTER B (40-49)",
+    "ciudad": "San Gil",
+    "tiempo": "4:03:11",
+    "diferencia": "+2:18:26",
+    "diploma": "diplomas/270.pdf"
+  },
+  {
+    "puesto": 108,
+    "placa": "302",
+    "nombre": "GEIMAR ANDRÉS VELANDIA ALARCÓN",
+    "categoria": "RECREATIVOS",
+    "ciudad": "Barbosa",
+    "tiempo": "4:05:28",
+    "diferencia": "+2:20:43",
+    "diploma": "diplomas/302.pdf"
+  },
+  {
+    "puesto": 109,
+    "placa": "308",
+    "nombre": "MARLIBIA PULIDO",
+    "categoria": "RECREATIVOS",
+    "ciudad": "Barbosa",
+    "tiempo": "4:06:05",
+    "diferencia": "+2:21:20",
+    "diploma": "diplomas/308.pdf"
+  },
+  {
+    "puesto": 110,
+    "placa": "292",
+    "nombre": "ALEJANDRA CAMERO",
+    "categoria": "DAMAS UNICA",
+    "ciudad": "",
+    "tiempo": "4:06:29",
+    "diferencia": "+2:21:44",
+    "diploma": "diplomas/292.pdf"
+  },
+  {
+    "puesto": 111,
+    "placa": "319",
+    "nombre": "ÁLVARO BARÓN PARRA",
+    "categoria": "BULL (90 KGS)",
+    "ciudad": "Villanueva",
+    "tiempo": "4:11:03",
+    "diferencia": "+2:26:18",
+    "diploma": "diplomas/319.pdf"
+  },
+  {
+    "puesto": 112,
+    "placa": "313",
+    "nombre": "CARLOS ANDRÉS TORRES PARRA",
+    "categoria": "BULL (90 KGS)",
+    "ciudad": "",
+    "tiempo": "4:19:07",
+    "diferencia": "+2:34:22",
+    "diploma": "diplomas/313.pdf"
+  },
+  {
+    "puesto": "DSQ",
+    "placa": "277",
+    "nombre": "CRISTÓBAL VARGAS PINZÓN",
+    "categoria": "MASTER C (+50)",
+    "ciudad": "",
+    "tiempo": "--",
+    "diferencia": "--",
+    "diploma": "diplomas/277.pdf"
+  },
+  {
+    "puesto": "DNF",
+    "placa": "306",
+    "nombre": "RUBEN MENDOZA",
+    "categoria": "RECREATIVOS",
+    "ciudad": "Barbosa",
+    "tiempo": "--",
+    "diferencia": "--",
+    "diploma": "diplomas/306.pdf"
+  },
+  {
+    "puesto": "DNF",
+    "placa": "238",
+    "nombre": "BRAYAM ESTHEINGER ANACONA GÓMEZ",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "Tunja",
+    "tiempo": "--",
+    "diferencia": "--",
+    "diploma": "diplomas/238.pdf"
+  },
+  {
+    "puesto": "DNF",
+    "placa": "241",
+    "nombre": "DANIEL GERMAN DIAZ PINEDA",
+    "categoria": "MASTER A (30-39)",
+    "ciudad": "San Gil",
+    "tiempo": "--",
+    "diferencia": "--",
+    "diploma": "diplomas/241.pdf"
+  },
+  {
+    "puesto": "DNF",
+    "placa": "202",
+    "nombre": "WILSON DAVID ARDILA QUINTERO",
+    "categoria": "SENIOR (18-29)",
+    "ciudad": "San Gil",
+    "tiempo": "--",
+    "diferencia": "--",
+    "diploma": "diplomas/202.pdf"
+  }
+]

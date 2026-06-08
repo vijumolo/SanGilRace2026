@@ -1,0 +1,213 @@
+const fs = require('fs');
+const { PDFDocument } = require('pdf-lib');
+
+const mapping = [
+  289, 291, 287, 294, 295, 297, 288, 290, 293, 296, 292, 202, 217, 206, 211, 207,
+  215, 205, 218, 210, 209, 214, 201, 212, 400, 323, 216, 203, 213, 238, 241, 230,
+  240, 228, 247, 246, 234, 233, 223, 225, 229, 244, 227, 245, 243, 222, 224, 226,
+  220, 236, 242, 248, 221, 237, 219, 239, 232, 231, 235, 260, 271, 273, 261, 267,
+  253, 263, 257, 265, 274, 258, 275, 256, 262, 268, 251, 272, 259, 320, 252, 254,
+  266, 250, 264, 255, 270, 277, 285, 280, 276, 284, 279, 283, 281, 278, 286, 282,
+  318, 315, 317, 316, 314, 312, 311, 319, 313, 306, 298, 307, 310, 303, 309, 301,
+  299, 305, 304, 302, 308
+];
+
+const globalText = `
+1. 217 CARLOS ALBERTO GUTIERREZ SENIOR (18-29) Curiti 1:44:45 --
+2. 206 CRISTIAN CAMILO CUBIDES SENIOR (18-29) Miraflores 1:44:55 +10
+3. 230 JOHN ALEXANDER PICO MASTER A (30-39) 1:52:37 +7:52
+4. 211 Emmanuel Avelino Caceres SENIOR (18-29) San Gil 1:52:55 +8:10
+5. 207 DAVID ANDRÉS FIGUEROA SENIOR (18-29) 1:54:21 +9:36
+6. 240 JORGE LUIS CANTILLO SOLANO MASTER A (30-39) 1:54:25 +9:40
+7. 228 JOHN JAIRO CARVAJAL MASTER A (30-39) Bucaramanga 1:55:51 +11:06
+8. 260 LUCHO CARVAJAL MASTER B (40-49) 1:57:39 +12:54
+9. 215 JONATAN SAMUEL CORONADO CASTAÑEDA SENIOR (18-29) Bucaramanga 2:00:52 +16:07
+10. 247 WINNER ANACONA MASTER A (30-39) 2:00:53 +16:08
+11. 271 YONI DAVID LEAL MASTER B (40-49) Pamplona 2:01:07 +16:22
+12. 246 JHONATAN EMILIO VARGAS ESTRADA MASTER A (30-39) 2:03:52 +19:07
+13. 205 ADRIÁN VARGAS SENIOR (18-29) Tunja 2:03:58 +19:13
+14. 234 JHON FREDY MOLINA BELTRAN MASTER A (30-39) Tunja 2:06:30 +21:45
+15. 233 LUIS HUMBERTO CUADROS MASTER A (30-39) Tunja 2:06:41 +21:56
+16. 285 JAIME MORA DÍAZ MASTER C (+50) Bucaramanga 2:07:19 +22:34
+17. 273 WILSON ZAMBRANO LARROTA MASTER B (40-49) 2:07:22 +22:37
+18. 218 YEFERSON FERNEY MANTILLA SENIOR (18-29) 2:09:42 +24:57
+19. 298 JORGE ALIRIO ORTIZ ZAMBRANO RECREATIVOS Pinchote 2:09:56 +25:11
+20. 223 FERNANDO BAYONA MASTER A (30-39) San Gil 2:11:53 +27:08
+21. 225 ANDRES GALVIS MASTER A (30-39) San Gil 2:13:46 +29:01
+22. 210 JUAN DARIO BARCENAS SENIOR (18-29) 2:13:57 +29:12
+23. 261 JULIÁN SANTANA AGUILAR MASTER B (40-49) Bucaramanga 2:14:15 +29:30
+24. 280 MIGUEL ANGEL PINZON PRADA MASTER C (+50) Contratación 2:14:22 +29:37
+25. 209 CARLOS ANDRÉS HERRERA SENIOR (18-29) 2:17:39 +32:54
+26. 267 CRISTIAN SOTO MASTER B (40-49) San Gil 2:17:53 +33:08
+27. 214 JOSE MANUEL YUNQUIL SANDOVAL SENIOR (18-29) Pinchote 2:18:07 +33:22
+28. 253 HÉCTOR RICARDO VARGAS JEREZ MASTER B (40-49) Barbosa 2:18:10 +33:25
+29. 229 JEFERSON LEONARDO VILLAMIZAR JAIMES MASTER A (30-39) 2:18:36 +33:51
+30. 201 OSCAR ANDRÉS CASTAÑEDA MARÍN SENIOR (18-29) Barbosa 2:18:46 +34:01
+31. 307 LUIS MIGUEL ORTIZ CARREÑO RECREATIVOS Pinchote 2:19:05 +34:20
+32. 263 JAVIER ALEXANDER BENÍTES REYES MASTER B (40-49) 2:19:30 +34:45
+33. 257 CÉSAR AUGUSTO TRIANA BAYONA MASTER B (40-49) 2:19:39 +34:54
+34. 244 ERWIN MENESES MASTER A (30-39) 2:20:10 +35:25
+35. 212 ANDRÉS PORRAS SENIOR (18-29) Contratación 2:20:36 +35:51
+36. 227 CARLOS CASTILLO MASTER A (30-39) San Gil 2:20:43 +35:58
+37. 265 NEFTALÍ ROJAS GARCÍA MASTER B (40-49) Contratación 2:20:54 +36:09
+38. 400 JOHANNI QUINTERO PINZON SENIOR (18-29) Aratoca 2:20:56 +36:11
+39. 274 EBEL JULIO RIVERA MASTER B (40-49) 2:22:35 +37:50
+40. 258 ALEX SANDRO DUARTE MASTER B (40-49) San Gil 2:25:11 +40:26
+41. 323 Hernan Dario Leon Ochoa SENIOR (18-29) Contratación 2:25:17 +40:32
+42. 275 CÉSAR URIEL BALLESTEROS MARIN MASTER B (40-49) Vélez 2:26:20 +41:35
+43. 289 SILVIA ARRIETA DAMAS UNICA 2:26:40 +41:55
+44. 245 CARLOS AUGUSTO VASQUEZ MASTER A (30-39) 2:27:18 +42:33
+45. 276 WILLIAM ENRIQUE VARGAS PALACIOS MASTER C (+50) Tunja 2:27:37 +42:52
+46. 318 RENE DIAZ BULL (90 KGS) 2:28:00 +43:15
+47. 256 ERNESTO BERNAL VARGAS MASTER B (40-49) 2:28:04 +43:19
+48. 315 GERMÁN DAVID SÁNCHEZ RUIZ BULL (90 KGS) 2:28:09 +43:24
+49. 310 SANTIAGO ZAMORA RECREATIVOS Barbosa 2:28:44 +43:59
+50. 317 YOINER YAMITH AMAYA RODRÍGUEZ BULL (90 KGS) 2:28:57 +44:12
+51. 291 VANESSA TARAZONA ROJAS DAMAS UNICA Bucaramanga 2:29:42 +44:57
+52. 284 JOSÉ WILLIAM PRADA APARICIO MASTER C (+50) San Vicente de Chucuri 2:30:14 +45:29
+53. 243 JENINSON HERNANDEZ SARMIENTO MASTER A (30-39) Barrancabermeja 2:31:16 +46:31
+54. 222 LUIS ALBERTO SUAREZ PADILLA MASTER A (30-39) Contratación 2:31:24 +46:39
+55. 287 LUNA ALEJANDRA REMOLINA LIZCANO DAMAS UNICA Tunja 2:31:26 +46:41
+56. 316 Leonel Fernando Pacheco Avila BULL (90 KGS) Tunja 2:31:28 +46:43
+57. 216 LEONARDO GARCIA SENIOR (18-29) San Gil 2:31:41 +46:56
+58. 224 ADRIAN OSVALDO GUERRERO SARMIENTO MASTER A (30-39) Contratación 2:31:49 +47:04
+59. 226 HELBER CASTRO PINZÓN MASTER A (30-39) San Gil 2:33:06 +48:21
+60. 220 JOAN FERNANDO CHACÓN COSSIO MASTER A (30-39) 2:33:14 +48:29
+61. 262 HENRY MARTINEZ RODRIGUEZ MASTER B (40-49) Bucaramanga 2:33:29 +48:44
+62. 268 JAVIER CORREA MASTER B (40-49) 2:34:31 +49:46
+63. 279 RAÚL PORRAS MASTER C (+50) San Gil 2:35:50 +51:05
+64. 236 JUNNIOR BUITRAGO MASTER A (30-39) San Gil 2:37:08 +52:23
+65. 294 YULI BAUTISTA DAMAS UNICA San Gil 2:38:26 +53:41
+66. 283 DELFO GÓMEZ BARAJAS MASTER C (+50) 2:38:31 +53:46
+67. 242 JUAN MARIO LEGUIZAMÓN BUITRAGO MASTER A (30-39) Tunja 2:39:29 +54:44
+68. 251 JOHN RENDON MASTER B (40-49) 2:39:59 +55:14
+69. 281 HUGO FERNANDO FUERTE SALAMANCA MASTER C (+50) Tunja 2:40:01 +55:16
+70. 272 LEONARDO FABIO GARCÍA BECERRA MASTER B (40-49) Curití 2:41:06 +56:21
+71. 259 HERNAN DARIO VILLANUEVA ACEVEDO MASTER B (40-49) 2:41:28 +56:43
+72. 248 HERNANDO DULCEY MASTER A (30-39) Bucaramanga 2:43:00 +58:15
+73. 303 LUIS EDUARDO DUARTE PERDOMO RECREATIVOS Socorro 2:43:41 +58:56
+74. 221 EIMAR ALFONSO ESPITIA GÓMEZ MASTER A (30-39) Socorro 2:43:43 +58:58
+75. 237 JULIAN TARAZONA MASTER A (30-39) San Gil 2:44:01 +59:16
+76. 309 JOSÉ ALBERTO CALVO JIMÉNEZ RECREATIVOS 2:47:39 +1:02:54
+77. 320 HORACIO ALBARRACIN MASTER B (40-49) San Gil 2:48:40 +1:03:55
+78. 252 ALFONSO MALAGON AVILA MASTER B (40-49) San Gil 2:48:53 +1:04:08
+79. 254 CESAR ORLANDO SALAMANCA RODRIGUEZ MASTER B (40-49) 2:51:52 +1:07:07
+80. 295 MARÍA JULIANA LÓPEZ GÓMEZ DAMAS UNICA San Gil 2:52:50 +1:08:05
+81. 266 JORGE GUTIERREZ MASTER B (40-49) 2:52:50 +1:08:05
+82. 297 MARÍA MARGARITA GIRALDO GARCÍA DAMAS UNICA 2:52:50 +1:08:05
+83. 288 GINNA KATHERIN MANTILLA VARGAS DAMAS UNICA 2:53:33 +1:08:48
+84. 301 ARVEY ARCINIEGAS RECREATIVOS Barbosa 2:54:15 +1:09:30
+85. 250 FRANK EDUARD MONSALVE RINCON MASTER B (40-49) 2:56:32 +1:11:47
+86. 314 OLMER FABIÁN MORENO ORTIZ BULL (90 KGS) Aratoca 2:56:50 +1:12:05
+87. 290 NATHALY PARDO DAMAS UNICA 2:57:06 +1:12:21
+88. 219 FREDDY ALEXANDER QUINTERO ORTIZ MASTER A (30-39) San Gil 2:58:20 +1:13:35
+89. 278 LUIS MORENO CARREÑO MASTER C (+50) Contratación 2:59:05 +1:14:20
+90. 203 ADNER DAVID CAMACHO MARÍN SENIOR (18-29) San Gil 3:02:12 +1:17:27
+91. 239 CARLOS ANDRÉS PÉREZ ÁVILA MASTER A (30-39) Bucaramanga 3:02:25 +1:17:40
+92. 293 CLAUDIA PATRICIA ANTOLINEZ ASCANIO DAMAS UNICA Bucaramanga 3:02:47 +1:18:02
+93. 264 RIGO ALVAREZ MASTER B (40-49) 3:04:42 +1:19:57
+94. 312 OSCAR REY BULL (90 KGS) Floridablanca 3:06:30 +1:21:45
+95. 296 ASTRID YULIETH ORDUZ RAMÍREZ DAMAS UNICA Bucaramanga 3:12:11 +1:27:26
+96. 255 NICOLÁS SILVA ORDÓÑEZ MASTER B (40-49) Bucaramanga 3:13:04 +1:28:19
+97. 311 RAÚL CARREÑO BULL (90 KGS) Barichara 3:17:09 +1:32:24
+98. 299 OLITH ANTONIO ARDILA JAIMES RECREATIVOS San Gil 3:21:43 +1:36:58
+99. 286 SERGIO SALAZAR MASTER C (+50) 3:24:13 +1:39:28
+100. 305 Edwin Gomez RECREATIVOS Aratoca 3:25:00 +1:40:15
+101. 232 FABIO HERNÁNDEZ MASTER A (30-39) 3:33:39 +1:48:54
+102. 231 IVÁN SÁNCHEZ MASTER A (30-39) 3:33:45 +1:49:00
+103. 304 JUAN SEBASTIÁN BERNAL RAMÍREZ RECREATIVOS Samacá 3:34:55 +1:50:10
+104. 235 CRISTIAN AYALA MASTER A (30-39) Curití 3:55:33 +2:10:48
+105. 282 JAIRO MANUEL PEREZ PEREZ MASTER C (+50) Cúcuta 3:58:23 +2:13:38
+106. 213 JUAN DIEGO GÓMEZ SENIOR (18-29) Villa Nueva 4:00:43 +2:15:58
+107. 270 RICARDO IVAN TIBADUIZA DIAZ MASTER B (40-49) San Gil 4:03:11 +2:18:26
+108. 302 GEIMAR ANDRÉS VELANDIA ALARCÓN RECREATIVOS Barbosa 4:05:28 +2:20:43
+109. 308 MARLIBIA PULIDO RECREATIVOS Barbosa 4:06:05 +2:21:20
+110. 292 ALEJANDRA CAMERO DAMAS UNICA 4:06:29 +2:21:44
+111. 319 ÁLVARO BARÓN PARRA BULL (90 KGS) Villanueva 4:11:03 +2:26:18
+112. 313 CARLOS ANDRÉS TORRES PARRA BULL (90 KGS) 4:19:07 +2:34:22
+DSQ 277 CRISTÓBAL VARGAS PINZÓN MASTER C (+50) -- --
+DNF 306 RUBEN MENDOZA RECREATIVOS Barbosa -- --
+DNF 238 BRAYAM ESTHEINGER ANACONA GÓMEZ MASTER A (30-39) Tunja -- --
+DNF 241 DANIEL GERMAN DIAZ PINEDA MASTER A (30-39) San Gil -- --
+DNF 202 WILSON DAVID ARDILA QUINTERO SENIOR (18-29) San Gil -- --
+`;
+
+async function processData() {
+  const lines = globalText.trim().split('\n');
+  const results = [];
+  
+  const regex = /^(?:\d+\.)?\s*(\d+)\s+(.+?)\s+(SENIOR \(18-29\)|MASTER A \(30-39\)|MASTER B \(40-49\)|MASTER C \(\+50\)|DAMAS UNICA|BULL \(90 KGS\)|RECREATIVOS)\s+(.*?)\s+(\d{1,2}:\d{2}:\d{2})\s+(.+)$/;
+  const regexAlt = /^(?:\d+\.)?\s*(\d+)\s+(.+?)\s+(SENIOR \(18-29\)|MASTER A \(30-39\)|MASTER B \(40-49\)|MASTER C \(\+50\)|DAMAS UNICA|BULL \(90 KGS\)|RECREATIVOS)\s+(\d{1,2}:\d{2}:\d{2})\s+(.+)$/;
+  const dnfRegex = /^(?:DNF|DSQ)\s+(\d+)\s+(.+?)\s+(SENIOR \(18-29\)|MASTER A \(30-39\)|MASTER B \(40-49\)|MASTER C \(\+50\)|DAMAS UNICA|BULL \(90 KGS\)|RECREATIVOS)\s*(.*?)\s*--\s*--$/;
+
+  let puesto = 1;
+  for (const line of lines) {
+    let match = line.match(regex);
+    if (match) {
+      results.push({
+        puesto: puesto++,
+        placa: match[1],
+        nombre: match[2].trim(),
+        categoria: match[3],
+        ciudad: match[4].trim(),
+        tiempo: match[5],
+        diferencia: match[6]
+      });
+    } else {
+      match = line.match(regexAlt);
+      if (match) {
+         results.push({
+          puesto: puesto++,
+          placa: match[1],
+          nombre: match[2].trim(),
+          categoria: match[3],
+          ciudad: '',
+          tiempo: match[4],
+          diferencia: match[5]
+        });
+      } else {
+        match = line.match(dnfRegex);
+        if (match) {
+          results.push({
+            puesto: line.startsWith('DSQ') ? 'DSQ' : 'DNF',
+            placa: match[1],
+            nombre: match[2].trim(),
+            categoria: match[3],
+            ciudad: match[4].trim(),
+            tiempo: '--',
+            diferencia: '--'
+          });
+        }
+      }
+    }
+  }
+
+  console.log(`Parsed ${results.length} results.`);
+
+  if (!fs.existsSync('public')) fs.mkdirSync('public');
+  if (!fs.existsSync('public/diplomas')) fs.mkdirSync('public/diplomas');
+
+  const diplomasPdfBytes = fs.readFileSync('DIPLOMAS SAN GIL RACE MTB 2026.pdf');
+  const diplomasDoc = await PDFDocument.load(diplomasPdfBytes);
+  const totalPages = diplomasDoc.getPageCount();
+
+  for (let i = 0; i < totalPages; i++) {
+    const singleDoc = await PDFDocument.create();
+    const [copiedPage] = await singleDoc.copyPages(diplomasDoc, [i]);
+    singleDoc.addPage(copiedPage);
+    const pdfBytes = await singleDoc.save();
+    
+    const placa = mapping[i] ? String(mapping[i]) : `unknown_${i}`;
+    fs.writeFileSync(`public/diplomas/${placa}.pdf`, pdfBytes);
+    
+    const resultItem = results.find(r => r.placa === placa);
+    if (resultItem) {
+        resultItem.diploma = `diplomas/${placa}.pdf`;
+    }
+  }
+
+  fs.writeFileSync('public/results.json', JSON.stringify(results, null, 2));
+  console.log('Finished splitting PDFs and saving results.json');
+}
+
+processData().catch(console.error);
